@@ -27,7 +27,6 @@ I build AI agents, LLM apps, and the tools around them.
       <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
       <img src="https://img.shields.io/badge/Claude%20Agent%20SDK-191919?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Agent SDK">
       <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP">
-      <img src="https://img.shields.io/badge/Vercel%20AI%20SDK-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel AI SDK">
     </td>
   </tr>
   <tr>
